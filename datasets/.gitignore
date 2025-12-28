@@ -1,0 +1,16 @@
+# Datasets
+*.csv
+*.geojson
+*.json
+*.zip
+
+# Large files
+*.shp
+*.tif
+
+# Processed data
+processed/
+raw/
+
+# Keep README
+!README.md

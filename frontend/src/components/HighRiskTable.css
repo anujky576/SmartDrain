@@ -1,0 +1,135 @@
+.high-risk-table {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.high-risk-table h3 {
+  margin: 0 0 20px 0;
+  font-size: 18px;
+  color: #1f2937;
+  font-weight: 600;
+}
+
+.no-data {
+  text-align: center;
+  padding: 40px;
+  color: #9ca3af;
+  font-size: 15px;
+}
+
+.table-container {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+thead {
+  background: #f9fafb;
+  border-bottom: 2px solid #e5e7eb;
+}
+
+th {
+  padding: 12px;
+  text-align: left;
+  font-size: 13px;
+  font-weight: 600;
+  color: #6b7280;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+td {
+  padding: 14px 12px;
+  font-size: 14px;
+  color: #374151;
+  border-bottom: 1px solid #f3f4f6;
+}
+
+tbody tr:hover {
+  background: #f9fafb;
+}
+
+tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.ward-name {
+  font-weight: 600;
+  color: #1f2937;
+}
+
+.risk-score {
+  font-weight: 600;
+  color: #ef4444;
+  font-size: 15px;
+}
+
+.drain-status {
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+  display: inline-block;
+}
+
+.drain-status.status-1,
+.drain-status.status-2 {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.drain-status.status-3 {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.drain-status.status-4,
+.drain-status.status-5 {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.priority-badge {
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  display: inline-block;
+}
+
+.priority-badge.critical {
+  background: #7f1d1d;
+  color: white;
+}
+
+.priority-badge.urgent {
+  background: #ef4444;
+  color: white;
+}
+
+.priority-badge.high {
+  background: #fca5a5;
+  color: #7f1d1d;
+}
+
+@media (max-width: 768px) {
+  .table-container {
+    overflow-x: scroll;
+  }
+
+  table {
+    min-width: 600px;
+  }
+
+  th, td {
+    padding: 10px 8px;
+    font-size: 12px;
+  }
+}
